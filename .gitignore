@@ -1,0 +1,8 @@
+DECISIONS.md
+emulator.log
+venv/
+mitmconfig/
+downloads/
+captures/
+__pycache__/
+apks/

@@ -1,0 +1,12 @@
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning:ldap3.*"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = ["frida", "captures", "downloads", "apks", "mitmconfig"]
+
+[tool.ruff.lint]
+# long-lived output files (the capture log, the taps file) are opened without `with`
+ignore = ["SIM115"]

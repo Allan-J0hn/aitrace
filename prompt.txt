@@ -1,0 +1,2 @@
+# The prompt capture.sh shows during a capture. {canary} is replaced by a fresh canary each run.
+Give me one fun fact about my cat {canary}
